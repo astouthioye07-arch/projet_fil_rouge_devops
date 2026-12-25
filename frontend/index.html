@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon compte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Mon compte</h1>
+  <p id="message" role="status"></p>
+
+  <section id="auth">
+    <form id="login">
+      <h2>Se connecter</h2>
+      <label>E-mail <input name="email" type="email" required></label>
+      <label>Mot de passe <input name="password" type="password" required></label>
+      <button>Se connecter</button>
+    </form>
+    <form id="register">
+      <h2>Créer un compte</h2>
+      <label>Nom <input name="name" required></label>
+      <label>E-mail <input name="email" type="email" required></label>
+      <label>Mot de passe <input name="password" type="password" minlength="8" required></label>
+      <button>Créer le compte</button>
+    </form>
+  </section>
+
+  <form id="profile" hidden>
+    <h2>Mon profil</h2>
+    <p id="email"></p>
+    <label>Nom <input name="name" required></label>
+    <label>Bio <textarea name="bio" rows="4"></textarea></label>
+    <button>Enregistrer</button>
+    <button type="button" id="logout">Se déconnecter</button>
+  </form>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
