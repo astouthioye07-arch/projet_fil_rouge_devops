@@ -31,3 +31,10 @@ Puis ouvrir http://localhost:5000
 
 ## État actuel
 Version 1 : inscription, connexion et modification du profil fonctionnelles en local.
+
+## Docker
+
+```bash
+docker build -t fil-rouge .
+docker run -p 5000:5000 -v fil-rouge-data:/data fil-rouge
+```
